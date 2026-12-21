@@ -1,0 +1,1 @@
+KrishiSetu — Smart Agriculture Information Portal featuring official 2026-27 MSP & Sugarcane FRP rates, crop library, government scheme eligibility checker, PMFBY/revenue calculators, and farmer query helpdesk. Built for Technofest 2026-27.
